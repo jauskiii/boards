@@ -1,0 +1,625 @@
+{
+ "slug": "eso-dps-beam",
+ "name": "ESO Beam DPS build",
+ "description": "Fatecarver beam DPS for every class (Update 49). Source: Hyperioxes.",
+ "source": "https://hyperioxes.com/eso/dps/beam-build",
+ "default_choice": "as",
+ "boards": [
+  {
+   "name": "Overview",
+   "only": "",
+   "cards": [
+    {
+     "type": "title",
+     "title": "Beam DPS for every class",
+     "body": "Pragmatic Fatecarver (Herald of the Tome) build. Guide version: Update 49 (last edited 28 May 2026) – check for newer changes.\nCondensed from the Hyperioxes guide. Blue names link to ESO-Hub, \"Why?\" notes fold open.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "picker",
+     "title": "Choose your subclass setup",
+     "body": "as | Assassination | Arcanist / Templar / Nightblade base | 145,350 DPS on the dummy\nsp | Aedric Spear | Templar only | 145,890 DPS on the dummy\nac | Animal Companions | Arcanist / Templar / Warden base | 144,621 DPS on the dummy\ngl | Grave Lord | Arcanist / Templar / Necromancer base | 143,887 DPS on the dummy\nsc | Storm Calling | Arcanist / Templar / Sorcerer base | 141,249 DPS on the dummy\ndk | Ardent Flame + Earthen Heart | Dragonknight only | 147,428 DPS – highest parse\n?? How were these ranked? | Each setup was parsed on the 21M Iron Atronach dummy (Update 49, Dark Elf, The Thief). Real fights differ – pick the one your class can use.\n?? Why is Fatecarver in every setup? | Every class keeps Herald of the Tome for Pragmatic Fatecarver and only swaps the other lines around it.\n?? Pragmatic or Exhausting Fatecarver? | Pragmatic gives a damage shield and interrupt immunity while channeling, which is better in most content.",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "boards",
+     "title": "Boards in this build",
+     "body": "Skills · Base setup\nSkills · Assassination\nSkills · Aedric Spear\nSkills · Animal Companions\nSkills · Grave Lord\nSkills · Storm Calling\nSkills · Ardent Flame + Earthen Heart\nGear\nPassives\nStats, CP & consumables\nParses & notes",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Herald of the Tome} | Arcanist line, Fatecarver\n{Dawn's Wrath} | Templar line, Solar Barrage + Vampire's Bane\n{Assassination} | Nightblade line, {Soul Harvest} ultimate",
+     "color": "#2a8c82",
+     "only": "as",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Herald of the Tome} | Arcanist line, Fatecarver\n{Dawn's Wrath} | Templar line, Solar Barrage + Vampire's Bane\n{Aedric Spear} | Templar line, {Crescent Sweep} ultimate",
+     "color": "#2a8c82",
+     "only": "sp",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Herald of the Tome} | Arcanist line, Fatecarver\n{Dawn's Wrath} | Templar line, Solar Barrage + Vampire's Bane\n{Animal Companions} | Warden line, {Wild Guardian} ultimate",
+     "color": "#2a8c82",
+     "only": "ac",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Herald of the Tome} | Arcanist line, Fatecarver\n{Dawn's Wrath} | Templar line, Solar Barrage + Vampire's Bane\n{Grave Lord} | Necromancer line, Archer + Siphon combo",
+     "color": "#2a8c82",
+     "only": "gl",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Herald of the Tome} | Arcanist line, Fatecarver\n{Dawn's Wrath} | Templar line, Solar Barrage + Vampire's Bane\n{Storm Calling} | Sorcerer line, {Hurricane}",
+     "color": "#2a8c82",
+     "only": "sc",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Herald of the Tome} | Arcanist line, Fatecarver\n{Ardent Flame} | Dragonknight line, Molten Whip + Searing Claw\n{Earthen Heart} | Dragonknight line\n?? Why no Dawn's Wrath? | Dragonknights replace Dawn's Wrath with their own two lines – this gives the highest parse in the guide.",
+     "color": "#2a8c82",
+     "only": "dk",
+     "w": 300
+    },
+    {
+     "type": "note",
+     "title": "The basics",
+     "body": "- **Race:** {Dark Elf} for 12-man, {Khajiit} for 4-man\n- **Mundus:** {The Thief}\n- **Attributes:** all 64 into Stamina\n- **Food:** {Braised Rabbit with Spring Vegetables}\n- **Potion:** Tri-Stat\n- **Armor:** 6 Medium + 1 Light\n?? Why Khajiit for 4-man? | In small groups supports often can't reach the crit damage cap, so Khajiit's extra crit damage is worth more.\n?? Does race matter a lot? | The guide puts the gap between the best and worst race at about 5% DPS.",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "link",
+     "title": "Original guide",
+     "body": "https://hyperioxes.com/eso/dps/beam-build\nFull guide with ESO Logs links.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "note",
+     "title": "My notes",
+     "body": "Double-click and write your own notes here.",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Base setup",
+   "only": "",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Base setup",
+     "body": "Herald of the Tome + Dawn's Wrath without a third line. Every subclass setup starts from this.\n**Rotation:** The Languid Eye → Stampede → Solar Barrage → Inspired Scholarship → Vampire's Bane → Fulminating Rune → Quick Cloak → Radiant Glory (under 20%) → Flail (under 3 Crux) → Fatecarver\n**Pre-cast:** Quick Cloak, Solar Barrage, Inspired Scholarship\n?? Why Flail before Fatecarver? | Flail builds Crux. Only cast it when you have under 3 Crux, then spend them with Fatecarver.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Base – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Base – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Vampire's Bane} | Dawn's Wrath DoT\nULTI: {The Languid Eye} | Herald of the Tome ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "General trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Barbed Trap} | Fighters Guild, trash\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "General trash – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Vampire's Bane} | Dawn's Wrath DoT\nULTI: {The Languid Eye} | Herald of the Tome ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Assassination",
+   "only": "as",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Assassination",
+     "body": "{Soul Harvest} replaces The Languid Eye on the front bar.\n**Rotation:** Soul Harvest (single target) or The Languid Eye (AoE) → Vampire's Bane → Stampede → Solar Barrage → Inspired Scholarship → Fulminating Rune → Quick Cloak → Radiant Glory (under 20%) → Flail → Fatecarver\n?? Soul Harvest or Incapacitating Strike? | {Incapacitating Strike} hits harder but gives no ultimate on kills – use it in fights where you won't get killing blows anyway.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {Soul Harvest} | Assassination ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Vampire's Bane} | Dawn's Wrath DoT\nULTI: {The Languid Eye} | Herald of the Tome ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {Soul Harvest} | Assassination ultimate\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Proximity Detonation} | AoE for trash\nULTI: {Elemental Rage} | Destruction Staff ultimate, trash",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Aedric Spear",
+   "only": "sp",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Aedric Spear",
+     "body": "{Crescent Sweep} replaces The Languid Eye on the front bar.\n**Rotation:** The Languid Eye → Crescent Sweep (only if the fight ends before you get another Languid Eye) → Vampire's Bane → Stampede → Solar Barrage → Inspired Scholarship → Fulminating Rune → Quick Cloak → Radiant Glory (under 20%) → Flail → Fatecarver",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {Crescent Sweep} | Aedric Spear ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Vampire's Bane} | Dawn's Wrath DoT\nULTI: {The Languid Eye} | Herald of the Tome ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {Crescent Sweep} | Aedric Spear ultimate\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Proximity Detonation} | AoE for trash\nULTI: {Elemental Rage} | Destruction Staff ultimate, trash",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Animal Companions",
+   "only": "ac",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Animal Companions",
+     "body": "{Deep Fissure} and {Blue Betty} come in, {Wild Guardian} is the ultimate on both bars.\n**Rotation:** Wild Guardian (if ready) → Deep Fissure → Vampire's Bane → Stampede → Solar Barrage → Inspired Scholarship → Quick Cloak → Blue Betty → Radiant Glory (under 20%) → Flail → Fatecarver\n**Pre-cast:** also Blue Betty and Deep Fissure\n?? Blue Betty or Bull Netch? | Use {Bull Netch} if you run out of Stamina rather than Magicka.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Deep Fissure} | Animal Companions\nULTI: {Wild Guardian} | Animal Companions ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Blue Betty} | Animal Companions, sustain\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Vampire's Bane} | Dawn's Wrath DoT\nULTI: {Wild Guardian} | Animal Companions ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Blue Betty} | Animal Companions, sustain\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Deep Fissure} | Animal Companions\nULTI: {Elemental Rage} | Destruction Staff ultimate, trash",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Grave Lord",
+   "only": "gl",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Grave Lord",
+     "body": "{Skeletal Archer} + {Detonating Siphon} combo, {Flawless Dawnbreaker} on the front bar.\n**Rotation:** Detonating Siphon right away if the Archer corpse is about to expire → The Languid Eye → Flawless Dawnbreaker (only if the fight is ending) → Stampede → Skeletal Archer → Detonating Siphon → Solar Barrage → Inspired Scholarship → Fulminating Rune → Quick Cloak → Radiant Glory (under 20%) → Flail → Fatecarver\n?? Why Archer before Siphon? | Detonating Siphon needs a corpse, and the Archer's corpse only lasts 5 seconds.\n?? When to slot Glacial Colossus? | It gives Major Vulnerability – worth it when nobody else in the group brings it.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Detonating Siphon} | Grave Lord – needs a corpse\nULTI: {Flawless Dawnbreaker} | Fighters Guild ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Skeletal Archer} | Grave Lord – makes the corpse\nULTI: {The Languid Eye} | Herald of the Tome ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {Glacial Colossus} | Grave Lord, Major Vulnerability\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Skeletal Archer} | Grave Lord – makes the corpse\nULTI: {Elemental Rage} | Destruction Staff ultimate, trash",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Storm Calling",
+   "only": "sc",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Storm Calling",
+     "body": "{Hurricane} replaces Camouflaged Hunter on the front bar.\n**Rotation:** The Languid Eye → Vampire's Bane → Stampede → Solar Barrage → Inspired Scholarship → Hurricane → Fulminating Rune → Quick Cloak → Radiant Glory (under 20%) → Flail → Fatecarver\n**Pre-cast:** also Hurricane\n?? Need a self-heal? | {Critical Surge} is the best heal while you are hitting something, {Resolving Vigor} when there is nothing to hit.\n?? Lots of movement? | {Ball of Lightning} is a mobility tool for movement-heavy fights.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Hurricane} | Storm Calling, pre-cast\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Vampire's Bane} | Dawn's Wrath DoT\nULTI: {The Languid Eye} | Herald of the Tome ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Radiant Glory} | execute – only when the enemy is under 20% HP\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Camouflaged Hunter} | Fighters Guild buff\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – back bar",
+     "body": "{Solar Barrage} | Dawn's Wrath, pre-cast\n{Fulminating Rune} | Herald of the Tome DoT\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Hurricane} | Storm Calling, pre-cast\nULTI: {Elemental Rage} | Destruction Staff ultimate, trash",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Ardent Flame + Earthen Heart",
+   "only": "dk",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Ardent Flame + Earthen Heart",
+     "body": "Dragonknight replaces Dawn's Wrath with its own lines. {Standard of Might} is the back bar ultimate.\n**Rotation:** Standard of Might (when ready) → refresh Searing Claw / Incinerate / Shatterspike if Molten Whip is about to drop → Stampede → Inspired Scholarship → Searing Claw → Incinerate → Shatterspike Mantle → Igneous Weapons → Quick Cloak → Flail (under 3 Crux) → Fatecarver\n?? Why recast Searing Claw first? | It has the shortest duration, so recasting it first keeps your Molten Whip stacks up.\n?? Need more healing? | {Burning Embers}, the other Searing Claw morph, heals more.\n?? Different glyph? | Use Absorb Stamina instead of Flame on the front dagger with this setup.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Searing Claw} | Ardent Flame – recast first\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Incinerate} | Dragonknight damage\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? Why a greatsword on the back bar? | It is only there for {Stampede}. In the trash setups a Destruction Staff replaces it for Elemental Blockade and Elemental Rage.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Default – back bar",
+     "body": "{Shatterspike Mantle} | Dragonknight damage\n{Molten Whip} | Ardent Flame – keep the stacks up\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Stampede} | Two Handed (greatsword)\n{Igneous Weapons} | Dragonknight buff\nULTI: {Standard of Might} | Ardent Flame ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – front bar",
+     "body": "{Cephaliarch's Flail} | Herald of the Tome, builds Crux\n{Pragmatic Fatecarver} | the beam – 22 m line, shield while channeling\n{Fulminating Rune} | Herald of the Tome DoT\n{Quick Cloak} | Dual Wield buff, pre-cast\n{Incinerate} | Dragonknight damage\nULTI: {The Languid Eye} | Herald of the Tome ultimate\n?? When do I use the trash setup? | Switching gear or bars for trash is only worth it with a gear swap addon.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash – back bar",
+     "body": "{Shatterspike Mantle} | Dragonknight damage\n{Molten Whip} | Ardent Flame – keep the stacks up\n{Inspired Scholarship} | Herald of the Tome buff, pre-cast\n{Elemental Blockade} | Destruction Staff, trash\n{Soul of Flame} | Ardent Flame, trash\nULTI: {Elemental Rage} | Destruction Staff ultimate, trash",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Gear",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "Base setup (best gear)",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Nerieneth} | Medium | Divines | Stamina\nShoulders | {Nerieneth} | Light | Divines | Stamina\nChest | {Slivers of the Null Arca} (perfected) | Medium | Divines | Stamina\nHands | {Slivers of the Null Arca} | Medium | Divines | Stamina\nBelt | {Slivers of the Null Arca} | Medium | Divines | Stamina\nLegs | {Slivers of the Null Arca} | Medium | Divines | Stamina\nFeet | {Slivers of the Null Arca} | Medium | Divines | Stamina\nNecklace | {Velothi Ur-Mage's Amulet} | Jewelry | Bloodthirsty | Increase Physical Harm\nRings ×2 | {Highland Sentinel} | Jewelry | Bloodthirsty | Increase Physical Harm\nFront dagger 1 | {Highland Sentinel} | Dagger | Nirnhoned | Flame\nFront dagger 2 | {Highland Sentinel} | Dagger | Charged | Poison\nBack | {Merciless Charge} (perfected) | Greatsword | Infused | Weapon Damage\n?? Do I swap gear for trash? | Not worth it unless you use a gear swap addon.\n?? Dragonknight? | Use Absorb Stamina instead of Flame on the first dagger.",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "Situational swaps",
+     "body": "- {Sul-Xan's Torment} – armor for trash packs and adds\n- {Ansuul's Torment} – armor for AoE bosses (142.9k parse)\n- {Crushing Wall} – inferno staff back bar for trash, replaces Merciless Charge\n?? Which one first? | Only bother once the base setup is done – these are for specific content.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "table",
+     "title": "No trial gear",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Nerieneth} | Medium | Divines | Stamina\nShoulders | {Nerieneth} | Light | Divines | Stamina\nBody ×5 | {Tide-Born Wildstalker} | Medium | Divines | Stamina\nNecklace | {Velothi Ur-Mage's Amulet} | Jewelry | Bloodthirsty | Increase Physical Harm\nRings ×2 | {Highland Sentinel} | Jewelry | Bloodthirsty | Increase Physical Harm\nFront daggers | {Highland Sentinel} | Dagger ×2 | Nirnhoned / Charged | Flame / Poison\nBack | {Merciless Charge} | Greatsword | Infused | Weapon Damage\n?? How much worse is it? | 135.7k on the dummy vs 147k with the best trial gear.",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Crafted only (beginner)",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Order's Wrath} | Medium | Divines | Stamina\nShoulders | {Order's Wrath} | Light | Divines | Stamina\nBody ×5 | {Tide-Born Wildstalker} | Medium | Divines | Stamina\nNecklace + rings | {Order's Wrath} | Jewelry | Bloodthirsty | Increase Physical Harm\nFront daggers | {Highland Sentinel} | Dagger ×2 | Nirnhoned / Charged | Flame / Poison\nBack | {Highland Sentinel} | Inferno Staff | Infused | Weapon Damage\n?? Need a situational skill? | Replace Fulminating Rune first, then Quick Cloak.",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "Alternatives",
+     "body": "- Crafted: {Order's Wrath}, {Tide-Born Wildstalker}\n- PvP: {Deadly Strike}",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Passives",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "Class lines",
+     "body": "Line | High | Medium | Low / skip\n{Dawn's Wrath} | Enduring Rays, Prism, Illuminate, Restoring Spirit | – | –",
+     "color": "#3b63c4",
+     "only": "as,sp,ac,gl,sc",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Assassination",
+     "body": "Line | High | Medium | Low / skip\n{Assassination} | Master Assassin, Executioner, Pressure Points, Hemorrhage | – | –",
+     "color": "#3b63c4",
+     "only": "as",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Aedric Spear",
+     "body": "Line | High | Medium | Low / skip\n{Aedric Spear} | Piercing Spear, Burning Light, Balanced Warrior | – | Spear Wall",
+     "color": "#3b63c4",
+     "only": "sp",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Animal Companions",
+     "body": "Line | High | Medium | Low / skip\n{Animal Companions} | Savage Beast, Flourish, Advanced Species | – | Bond with Nature",
+     "color": "#3b63c4",
+     "only": "ac",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Grave Lord",
+     "body": "Line | High | Medium | Low / skip\n{Grave Lord} | Death Knell, Dismember, Rapid Rot | – | Reusable Parts",
+     "color": "#3b63c4",
+     "only": "gl",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Storm Calling",
+     "body": "Line | High | Medium | Low / skip\n{Storm Calling} | Capacitor, Energized, Amplitude, Expert Mage | – | –",
+     "color": "#3b63c4",
+     "only": "sc",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Earthen Heart",
+     "body": "Line | High | Medium | Low / skip\n{Earthen Heart} | Landslide, Blessing at the Peak | – | Mountain Giant\n?? Ardent Flame passives? | Not listed clearly in the guide – check the original.",
+     "color": "#3b63c4",
+     "only": "dk",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Weapons & armor",
+     "body": "Line | High | Medium | Low / skip\n{Dual Wield} | Focused Killer, Ambidextrous, Controlled Fury, Twin Blade and Blunt | Ruffian | –\n{Two Handed} | Heavy Weapons, Balanced Blade | – | Forceful, Follow Up, Battle Rush\n{Destruction Staff} | – | Penetrating Magic, Elemental Force, Ancient Knowledge | Tri Focus, Destruction Expert\n{Light Armor} | Prodigy, Concentration | – | Grace, Evocation, Spell Warding\n{Medium Armor} | Dexterity, Agility | – | Wind Walker, Athletics. Improved Sneak: skip\n?? Focused Killer & Ruffian tooltips? | Misleading – both also buff Light and Heavy Attacks.",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Guilds & craft",
+     "body": "Line | High | Medium | Low / skip\n{Fighters Guild} | Slayer | Intimidating Presence, Banish the Wicked, Skilled Tracker | Bounty Hunter: skip\n{Undaunted} | Undaunted Command, Undaunted Mettle | – | –\n{Alchemy} | Medicinal Use | – | everything else: skip",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 640
+    }
+   ]
+  },
+  {
+   "name": "Stats, CP & consumables",
+   "only": "",
+   "cards": [
+    {
+     "type": "list",
+     "title": "Race",
+     "body": "{Dark Elf} | best for 12-man content\n{Khajiit} | best for 4-man content\nOther options | {Orc}, {High Elf}, {Wood Elf}, {Imperial}, {Redguard}",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Mundus & attributes",
+     "body": "{The Thief} | default for all content\nAttributes | all 64 into Stamina",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Champion Points",
+     "body": "Warfare (blue) | {Master-at-Arms}, {Biting Aura}, {Fighting Finesse}, {Wrathful Strikes}\nFitness (red) | {Boundless Vitality}, {Fortified}, {Bloody Renewal}, {Rejuvenation}\nCraft (green) | {Steed's Blessing}\nSwaps | {Exploiter} for Fighting Finesse if supports can't reach crit cap. {Reaving Blows} for more healing. {Celerity} for movement speed\n?? Does Steed's Blessing help in combat? | No – it is only out-of-combat movement speed.",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Food",
+     "body": "{Braised Rabbit with Spring Vegetables} | default\n{Artaeum Takeaway Broth} | sustain (cheaper: {Dubious Camoran Throne})\n{Hearty Garlic Corn Chowder} | max damage / parsing\n{Lava Foot Soup-and-Saltrice} | if you need Stamina Recovery",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Potions",
+     "body": "Tri-Stat | default. Columbine + Bugloss + Mountain Flower\nHeroism | situational, Minor Heroism uptime, very expensive. Dragon Rheum + Dragon's Blood + Columbine",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Parses & notes",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "Dummy parses (Update 49)",
+     "body": "Setup | DPS\nArdent Flame + Earthen Heart (DK) | 147,428\nAedric Spear | 145,890\nAssassination | 145,350\nAnimal Companions | 144,621\nGrave Lord | 143,887\nAnsuul's Torment gear | 142,869\nStorm Calling | 141,249\nTide-Born (no trial) | 135,673\nCrafted only | 117,854\n?? Test conditions? | 21M Iron Atronach dummy, 6 Medium / 1 Light armor, Dark Elf, The Thief, Hearty Garlic Corn Chowder.",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "Good to know",
+     "body": "- Beam abilities became direct damage in Update 46\n- Fatecarver hits everything in its 22 m line at full damage\n- The guide is for Update 49 – newer patches may change numbers",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    }
+   ]
+  }
+ ]
+}

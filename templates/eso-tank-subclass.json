@@ -1,0 +1,839 @@
+{
+ "slug": "eso-tank-subclass",
+ "name": "ESO Tank build",
+ "description": "PvE subclass tank for every class (Update 51). Source: Hyperioxes.",
+ "source": "https://hyperioxes.com/eso/tank/subclass-build",
+ "default_choice": "gl",
+ "boards": [
+  {
+   "name": "Overview",
+   "only": "",
+   "cards": [
+    {
+     "type": "title",
+     "title": "Tank build for every class",
+     "body": "PvE subclass tank, up to date for Update 51 (6 Oct 2026).\nCondensed from the Hyperioxes guide. Blue names link to ESO-Hub, \"Why?\" notes fold open.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "picker",
+     "title": "Choose your setup",
+     "body": "gl | Grave Lord | Warden / Nightblade / Necromancer base | Exiled Redoubt HM, Lucent Citadel, Naj-Caldeesh\nds | Daedric Summoning | Warden / Nightblade / Sorcerer base | Lep Seclusa HM, Sanity's Edge\nrl | Restoring Light | Warden / Nightblade / Templar base | Red Petal Bastion HM, Lucent Citadel, Naj-Caldeesh\nsoa | Soldier of Apocrypha | Warden / Nightblade / Arcanist base | Bal Sunnar HM, Lep Seclusa\naf | Ardent Flame | Warden / Necromancer / Dragonknight base | Black Gem Foundry HM, Rockgrove\n?? Why is Grave Lord the default? | The guide calls Winter's Embrace + Siphoning + Grave Lord the best subclass combo for most groups.\n?? Why subclass and not a pure class? | Subclassing is more flexible and works with any base class. A pure class can be better in a good, organised group.\n?? Why is Ardent Flame different? | For Dragonknights, Ardent Flame replaces Siphoning because Heart of Flame already covers sustain.",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "boards",
+     "title": "Boards in this build",
+     "body": "Skills · Grave Lord\nSkills · Daedric Summoning\nSkills · Restoring Light\nSkills · Soldier of Apocrypha\nSkills · Ardent Flame\nSituational skills\nGear · Dungeons\nGear · Trials\nGear · Beginner & alternatives\nPassives\nStats, CP & consumables\nWhere to use & patch notes",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Winter's Embrace} | Warden line, always taken\n{Siphoning} | Nightblade line, sustain\n{Grave Lord} | Necromancer line, {Glacial Colossus} ultimate",
+     "color": "#2a8c82",
+     "only": "gl",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Winter's Embrace} | Warden line, always taken\n{Siphoning} | Nightblade line, sustain\n{Daedric Summoning} | Sorcerer line, {Summon Charged Atronach} ultimate",
+     "color": "#2a8c82",
+     "only": "ds",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Winter's Embrace} | Warden line, always taken\n{Siphoning} | Nightblade line, sustain\n{Restoring Light} | Templar line, {Reviving Barrier} ultimate",
+     "color": "#2a8c82",
+     "only": "rl",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Winter's Embrace} | Warden line, always taken\n{Siphoning} | Nightblade line, sustain\n{Soldier of Apocrypha} | Arcanist line, {Gibbering Shelter} ultimate",
+     "color": "#2a8c82",
+     "only": "soa",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Your skill lines",
+     "body": "{Winter's Embrace} | Warden line, always taken\n{Ardent Flame} | Dragonknight line, replaces Siphoning\n{Grave Lord} | Necromancer line, {Glacial Colossus} ultimate\n?? Why no Siphoning? | {Heart of Flame} covers sustain, so the Siphoning line is not needed.",
+     "color": "#2a8c82",
+     "only": "af",
+     "w": 300
+    },
+    {
+     "type": "note",
+     "title": "The basics",
+     "body": "- **Race:** {Nord}\n- **Mundus:** {The Atronach}, or {The Lady} below 33k armor\n- **Attributes:** all 64 into Health\n- **Food:** {Jewels of Misrule}\n- **Potion:** Tri-Stat\n- **Gear:** {Baron Zaudrus} + {Lucent Echoes} + {War Machine}\n?? Why Nord? | Every racial passive is a tank stat: +2600 armor, +1500 Stamina with extra ultimate, +1000 Health and frost resistance.\n?? Why The Atronach and not The Lady? | Atronach helps Magicka sustain. The Lady only matters if you are below the 33,000 armor cap.\n?? How much Health? | No fixed number. Usually stay under ~45k unless a fight needs more.",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "link",
+     "title": "Original guide",
+     "body": "https://hyperioxes.com/eso/tank/subclass-build\nFull guide with ESO Logs links and details.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "note",
+     "title": "Friend's notes",
+     "body": "Double-click and write your own notes here.\n- [[TODO]] farm {Lucent Echoes}\n- [[TODO]] craft 100 Tri-Stat potions",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Grave Lord",
+   "only": "gl",
+   "cards": [
+    {
+     "type": "note",
+     "title": "How to use these setups",
+     "body": "- **Regular** is the starting point for everything\n- **Trash** setups only with a gear swap addon\n- **Tanky** for hard bosses\n?? Why Glacial Colossus? | It is the Grave Lord ultimate and adds group damage. Update 52 (PTS) makes it cost 175 instead of 150.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Trample} | Magic morph · Thief's Swiftness / Heroism\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Shield Throw and not Inner Rage? | Inner Rage's synergy is unreliable in Group Finder runs, so Shield Throw is the safer taunt. Inner Rage comes back for easy trash.\n?? Why Ulfsild's Contingency? | It is the default damage shield. In tough fights you can swap it for Resolving Vigor (strong heal over time + Minor Resolve).",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Soul Burst} | Damage Shield / Anchorite's Potency / Courage\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – front bar",
+     "body": "{Inner Rage} | Inner Fire morph, taunt (trash)\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Power Bash} | base skill, procs Void Bash\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? When do I use the trash setup? | Only if you use a gear swap addon – swapping by hand between packs is not worth it.\n?? Why Razor Caltrops and Pulsar? | Caltrops puts AoE Major Breach on the whole pack. Pulsar with a Charged ice staff almost always applies Chilled to everything.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Charging Maneuver? | 45% movement speed for the group between trial trash packs.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Charging Maneuver} | Rapid Maneuver morph, group speed\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Revealing Flare} | base skill, Major Protection\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Revealing Flare? | Major Protection = 10% less damage taken. Worth a slot on hard bosses, not on easy content.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Soul Burst} | Damage Shield / Anchorite's Potency / Courage\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Daedric Summoning",
+   "only": "ds",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Daedric Summoning",
+     "body": "Same bars as Grave Lord, but the back bar ultimate is {Summon Charged Atronach}.\n- Situational: {Regenerative Ward}, {Bound Aegis}\n- Trash setups: not shown clearly in the guide – check the original\n?? Why Hardened Ward in Tanky? | A bigger damage shield on the front bar, and Ulfsild's moves to the back bar so you have a shield on both bars.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Trample} | Magic morph · Thief's Swiftness / Heroism\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Shield Throw and not Inner Rage? | Inner Rage's synergy is unreliable in Group Finder runs, so Shield Throw is the safer taunt. Inner Rage comes back for easy trash.\n?? Why Ulfsild's Contingency? | It is the default damage shield. In tough fights you can swap it for Resolving Vigor (strong heal over time + Minor Resolve).",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Soul Burst} | Damage Shield / Anchorite's Potency / Courage\nULTI: {Summon Charged Atronach} | Daedric Summoning ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Revealing Flare} | base skill, Major Protection\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Hardened Ward} | big damage shield\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Revealing Flare? | Major Protection = 10% less damage taken. Worth a slot on hard bosses, not on easy content.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\nULTI: {Summon Charged Atronach} | Daedric Summoning ultimate",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Restoring Light",
+   "only": "rl",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Restoring Light",
+     "body": "Back bar slot 5 is {Extended Ritual}, ultimate {Reviving Barrier}.\n- Also situational: {Radiant Aura}, {Repentance}\n?? Restoring Focus or Frost Cloak? | Use {Restoring Focus} instead of Expansive Frost Cloak only if your group already has Major Resolve from someone else.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Trample} | Magic morph · Thief's Swiftness / Heroism\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Shield Throw and not Inner Rage? | Inner Rage's synergy is unreliable in Group Finder runs, so Shield Throw is the safer taunt. Inner Rage comes back for easy trash.\n?? Why Ulfsild's Contingency? | It is the default damage shield. In tough fights you can swap it for Resolving Vigor (strong heal over time + Minor Resolve).",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Extended Ritual} | Cleansing Ritual morph\nULTI: {Reviving Barrier} | Barrier morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – front bar",
+     "body": "{Inner Rage} | Inner Fire morph, taunt (trash)\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Power Bash} | base skill, procs Void Bash\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? When do I use the trash setup? | Only if you use a gear swap addon – swapping by hand between packs is not worth it.\n?? Why Razor Caltrops and Pulsar? | Caltrops puts AoE Major Breach on the whole pack. Pulsar with a Charged ice staff almost always applies Chilled to everything.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\nULTI: {Reviving Barrier} | Barrier morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Charging Maneuver} | Rapid Maneuver morph, group speed\nULTI: {Reviving Barrier} | Barrier morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Revealing Flare} | base skill, Major Protection\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Revealing Flare? | Major Protection = 10% less damage taken. Worth a slot on hard bosses, not on easy content.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Extended Ritual} | Cleansing Ritual morph\nULTI: {Reviving Barrier} | Barrier morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Soldier of Apocrypha",
+   "only": "soa",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Soldier of Apocrypha",
+     "body": "{Runeguard of Still Waters} replaces Ulfsild's, and {Gibbering Shelter} is on both bars.\n?? Why the same ultimate on both bars? | The guide double-bars Gibbering Shelter so it is always ready, whichever bar you are on.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Trample} | Magic morph · Thief's Swiftness / Heroism\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Runeguard of Still Waters} | Runic Defense morph\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)\n?? Why Shield Throw and not Inner Rage? | Inner Rage's synergy is unreliable in Group Finder runs, so Shield Throw is the safer taunt. Inner Rage comes back for easy trash.\n?? Why Ulfsild's Contingency? | It is the default damage shield. In tough fights you can swap it for Resolving Vigor (strong heal over time + Minor Resolve).",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Soul Burst} | Damage Shield / Anchorite's Potency / Courage\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – front bar",
+     "body": "{Inner Rage} | Inner Fire morph, taunt (trash)\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Power Bash} | base skill, procs Void Bash\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)\n?? When do I use the trash setup? | Only if you use a gear swap addon – swapping by hand between packs is not worth it.\n?? Why Razor Caltrops and Pulsar? | Caltrops puts AoE Major Breach on the whole pack. Pulsar with a Charged ice staff almost always applies Chilled to everything.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Runeguard of Still Waters} | Runic Defense morph\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Runeguard of Still Waters} | Runic Defense morph\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Charging Maneuver} | Rapid Maneuver morph, group speed\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Revealing Flare} | base skill, Major Protection\n{Siphoning Attacks} | Siphoning Strikes morph, sustain\n{Impervious Runeward} | Runespite Ward morph\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)\n?? Why Revealing Flare? | Major Protection = 10% less damage taken. Worth a slot on hard bosses, not on easy content.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Runeguard of Still Waters} | Runic Defense morph\nULTI: {Gibbering Shelter} | Gibbering Shield morph (both bars)",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Skills · Ardent Flame",
+   "only": "af",
+   "cards": [
+    {
+     "type": "note",
+     "title": "Ardent Flame (Dragonknight)",
+     "body": "{Heart of Flame} replaces Siphoning Attacks, {Hearth and Home} replaces Soul Burst.\n?? Heart of Flame or Soul of Flame? | {Soul of Flame} gives an AoE interrupt for casting enemies, but you lose Heart of Flame's heal.\n?? Glacial Colossus or Standard of Might? | {Standard of Might} gives less group damage. Use it only for very hard mechanics where its buffs help.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Trample} | Magic morph · Thief's Swiftness / Heroism\n{Heart of Flame} | Core of Flame, sustain + heal\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? Why Shield Throw and not Inner Rage? | Inner Rage's synergy is unreliable in Group Finder runs, so Shield Throw is the safer taunt. Inner Rage comes back for easy trash.\n?? Why Ulfsild's Contingency? | It is the default damage shield. In tough fights you can swap it for Resolving Vigor (strong heal over time + Minor Resolve).",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Regular – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Hearth and Home} | Hearthfire morph\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – front bar",
+     "body": "{Inner Rage} | Inner Fire morph, taunt (trash)\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Heart of Flame} | Core of Flame, sustain + heal\n{Power Bash} | base skill, procs Void Bash\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph\n?? When do I use the trash setup? | Only if you use a gear swap addon – swapping by hand between packs is not worth it.\n?? Why Razor Caltrops and Pulsar? | Caltrops puts AoE Major Breach on the whole pack. Pulsar with a Charged ice staff almost always applies Chilled to everything.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (dungeon) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Hearth and Home} | Hearthfire morph\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Razor Caltrops} | Caltrops morph, AoE Major Breach\n{Heart of Flame} | Core of Flame, sustain + heal\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash (trial) – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Pulsar} | Impulse morph, AoE Chilled\n{Elemental Blockade} | Wall of Elements morph\n{Hearth and Home} | Hearthfire morph\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – front bar",
+     "body": "{Shield Throw} | taunt · Taunt / Sage's Remedy / Maim\n{Burning Embers} | Searing Strike morph\n{Heart of Flame} | Core of Flame, sustain + heal\n{Ulfsild's Contingency} | Damage Shield / Gladiator's Tenacity / Resolve\n{Polar Wind} | Arctic Wind morph, heal\nULTI: {Temporal Guard} | Undo morph",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Tanky – back bar",
+     "body": "{Expansive Frost Cloak} | Frost Cloak morph, Major Resolve for group\n{Wield Soul} | Pull / Druid's Resurgence / Cowardice\n{Elemental Susceptibility} | Weakness to Elements morph\n{Elemental Blockade} | Wall of Elements morph\n{Hearth and Home} | Hearthfire morph\nULTI: {Glacial Colossus} | Frozen Colossus morph",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Situational skills",
+   "only": "",
+   "cards": [
+    {
+     "type": "list",
+     "title": "Defensive swaps",
+     "body": "{Revealing Flare} | Major Protection (10% less damage) for harder fights\n{Resolving Vigor} | strong HoT + Minor Resolve, can replace Ulfsild's\n{Echoing Vigor} | heals 6 allies over 16 s, no Minor Resolve\n{Defensive Stance} | shield, reflects next projectile, more block mitigation\n{Immovable} | block mitigation + CC immunity\n{Shimmering Shield} | projectile-only shield for dangerous projectile fights\n?? Resolving or Echoing Vigor? | Resolving keeps you alive (and gives Minor Resolve). Echoing heals the group – only take it when you are comfortable surviving the fight.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Group utility",
+     "body": "{Destructive Clench} | Major Maim for 5 s with double ice staff (e.g. Kyne's Aegis)\n{Crushing Shock} | interrupt an enemy far away\n{Race Against Time} | snare removal, also triggers Concentrated Barrier\n{Aggressive Horn} | max stam/mag + Major Force, Force often redundant\n{Exhilarating Drain} | Vampire only, +20 ult, risky in hard fights",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Trash pack tools",
+     "body": "{Inner Rage} | taunt for easier fights, costs Magicka\n{Razor Caltrops} | AoE Major Breach on trash / adds\n{Pulsar} | with Charged ice staff, near-guaranteed AoE Chilled\n{Power Bash} | procs Void Bash to stack small trash\n{Charging Maneuver} | 45% group movement speed, costs Stamina",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Options for your line",
+     "body": "{Regenerative Ward} | heal + shield\n{Bound Aegis} | defensive buff",
+     "color": "#5f8a2f",
+     "only": "ds",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Options for your line",
+     "body": "{Restoring Focus} | replaces Frost Cloak if group already has Major Resolve\n{Radiant Aura} | Restoring Light option\n{Repentance} | Restoring Light option",
+     "color": "#5f8a2f",
+     "only": "rl",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Options for your line",
+     "body": "{Soul of Flame} | AoE interrupt, replaces Heart of Flame\n{Standard of Might} | very hard mechanics, less group DPS",
+     "color": "#5f8a2f",
+     "only": "af",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Gear · Dungeons",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "General setup (PUG / dungeon boss)",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Baron Zaudrus} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Baron Zaudrus} | Light | Sturdy/Divines | Tri-Stat\nChest | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nHands | {Lucent Echoes} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Lucent Echoes} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nFeet | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nNecklace | {War Machine} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nRings ×2 | {War Machine} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nFront 1H | {Armor of the Trainee} | Any 1H | Decisive | Hardening\nShield | {Druid's Braid} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {War Machine} | Ice Staff | Infused | Crusher\n?? Why Lucent Echoes? | While you are above 50% Health it boosts the group's critical damage and healing. Below 50% it cuts your own damage taken.\n?? Why Sturdy or Divines? | Both are good – Sturdy for more block, Divines for a stronger mundus. Reinforced pieces switch to Sturdy/Divines if you go over the armor cap.\n?? Harmony or Infused jewelry? | Harmony when there are 2+ synergies around. With random groups Infused is often better.",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "No Grave Lord in your setup",
+     "body": "- Use {Archdruid Devyric} instead of {Baron Zaudrus}\n?? Why? | The guide swaps Baron Zaudrus out when you are not running the Grave Lord line.",
+     "color": "#c2413b",
+     "only": "ds,rl,soa",
+     "w": 300
+    },
+    {
+     "type": "table",
+     "title": "Dungeon trash",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Magma Incarnate} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Spaulder of Ruin} | Light | Sturdy/Divines | Tri-Stat\nChest | {Turning Tide} | Heavy | Reinforced | Tri-Stat\nHands | {Turning Tide} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Turning Tide} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Turning Tide} | Heavy | Reinforced | Tri-Stat\nFeet | {Turning Tide} | Heavy | Reinforced | Tri-Stat\nNecklace | {Powerful Assault} | Jewelry | Swift | Reduce Magicka Cost\nRings ×2 | {Powerful Assault} | Jewelry | Swift | Reduce Magicka Cost\nFront 1H | {Void Bash} | Any 1H | Decisive | Hardening\nShield | {Void Bash} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Powerful Assault} | Ice Staff | Charged | Crusher\n?? Why swap sets for trash? | {Turning Tide} is better for short pulls, {Powerful Assault} procs from Razor Caltrops, {Void Bash} stacks enemies. Swift jewelry gives movement speed and a Charged staff makes Pulsar apply Chilled.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "Gear tips",
+     "body": "- Tri-Stat enchants are expensive → Health/Stamina/Magicka to start\n- Weakening on front 1H for groups without a healer\n- Nobody runs {Ink-Scribe's Verve} → {Saxhleel Champion} for Major Force",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Gear · Trials",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "Trial setup 1 – boss",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Baron Zaudrus} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Baron Zaudrus} | Light | Sturdy/Divines | Tri-Stat\nChest | {Pearlescent Ward} | Heavy | Reinforced | Tri-Stat\nHands | {Pearlescent Ward} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Pearlescent Ward} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Pearlescent Ward} | Heavy | Reinforced | Tri-Stat\nFeet | {Pearlescent Ward} | Heavy | Reinforced | Tri-Stat\nNecklace | {Xoryn's Masterpiece} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nRings ×2 | {Xoryn's Masterpiece} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nFront 1H | {Xoryn's Masterpiece} | Any 1H | Decisive | Hardening\nShield | {Xoryn's Masterpiece} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Xoryn's Masterpiece} | Ice Staff | Infused | Crusher\n?? Setup 1 or setup 2? | Setup 1 (Pearlescent Ward + Xoryn's) is for organised trial groups. Setup 2 uses Lucent Echoes + Powerful Assault and needs a Vigor skill on the back bar.",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Trial setup 1 – trash",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Baron Zaudrus} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Baron Zaudrus} | Light | Sturdy/Divines | Tri-Stat\nChest | {Pearlescent Ward} | Heavy | Reinforced | Tri-Stat\nHands | {Pearlescent Ward} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Pearlescent Ward} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Pearlescent Ward} | Heavy | Reinforced | Tri-Stat\nFeet | {Pearlescent Ward} | Heavy | Reinforced | Tri-Stat\nNecklace | {Xoryn's Masterpiece} | Jewelry | Swift | Reduce Magicka Cost\nRings ×2 | {Xoryn's Masterpiece} | Jewelry | Swift | Reduce Magicka Cost\nFront 1H | {Xoryn's Masterpiece} | Any 1H | Decisive | Hardening\nShield | {Xoryn's Masterpiece} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Xoryn's Masterpiece} | Ice Staff | Charged | Crusher\n?? Why keep the same sets for trash? | Trial trash can be hard, so the ultimate sets stay on. Only traits change (Swift, Charged).",
+     "color": "#c2413b",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "Setup 1 notes",
+     "body": "- Nobody has {Ink-Scribe's Verve} → swap Xoryn's for {Saxhleel Champion}",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "table",
+     "title": "Trial setup 2 – boss",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Baron Zaudrus} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Baron Zaudrus} | Light | Sturdy/Divines | Tri-Stat\nChest | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nHands | {Lucent Echoes} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Lucent Echoes} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nFeet | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nNecklace | {Powerful Assault} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nRings ×2 | {Powerful Assault} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nFront 1H | {Armor of the Trainee} | Any 1H | Decisive | Hardening\nShield | {Druid's Braid} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Powerful Assault} | Ice Staff | Infused | Crusher\n?? Why a Vigor skill? | Powerful Assault only procs from back bar skills like {Resolving Vigor} or {Echoing Vigor}.",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Trial setup 2 – trash",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Baron Zaudrus} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Baron Zaudrus} | Light | Sturdy/Divines | Tri-Stat\nChest | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nHands | {Lucent Echoes} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Lucent Echoes} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nFeet | {Lucent Echoes} | Heavy | Reinforced | Tri-Stat\nNecklace | {Powerful Assault} | Jewelry | Swift | Reduce Magicka Cost\nRings ×2 | {Powerful Assault} | Jewelry | Swift | Reduce Magicka Cost\nFront 1H | {Armor of the Trainee} | Any 1H | Decisive | Hardening\nShield | {Druid's Braid} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Powerful Assault} | Ice Staff | Charged | Crusher\n?? Why move Caltrops to the back bar? | Swap Razor Caltrops with Expansive Frost Cloak so Caltrops procs Powerful Assault from the back bar.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "note",
+     "title": "No Grave Lord in your setup",
+     "body": "- Use {Archdruid Devyric} instead of {Baron Zaudrus}",
+     "color": "#c2413b",
+     "only": "ds,rl,soa",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Gear · Beginner & alternatives",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "Crafted (beginner)",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Druid's Braid} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Druid's Braid} | Light | Sturdy/Divines | Tri-Stat\nChest | {Wretched Vitality} | Heavy | Reinforced | Tri-Stat\nHands | {Wretched Vitality} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Wretched Vitality} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Wretched Vitality} | Heavy | Reinforced | Tri-Stat\nFeet | {Wretched Vitality} | Heavy | Reinforced | Tri-Stat\nNecklace | {Druid's Braid} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nRings ×2 | {Druid's Braid} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nFront 1H | {Druid's Braid} | Any 1H | Decisive | Hardening\nShield | {Druid's Braid} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Druid's Braid} | Ice Staff | Infused | Crusher\n?? Why crafted gear first? | You can get it right away without dungeons or trials. Use Health/Stamina/Magicka enchants – Tri-Stat is not worth it on temporary gear.",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "No trial gear",
+     "body": "Slot | Set | Weight | Trait | Enchant\nHead | {Baron Zaudrus} | Medium | Sturdy/Divines | Tri-Stat\nShoulders | {Baron Zaudrus} | Light | Sturdy/Divines | Tri-Stat\nChest | {Crimson Oath's Rive} | Heavy | Reinforced | Tri-Stat\nHands | {Crimson Oath's Rive} | Heavy | Sturdy/Divines | Tri-Stat\nBelt | {Crimson Oath's Rive} | Heavy | Sturdy/Divines | Tri-Stat\nLegs | {Crimson Oath's Rive} | Heavy | Reinforced | Tri-Stat\nFeet | {Crimson Oath's Rive} | Heavy | Reinforced | Tri-Stat\nNecklace | {Powerful Assault} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nRings ×2 | {Powerful Assault} | Jewelry | Harmony/Infused | Reduce Magicka Cost\nFront 1H | {Armor of the Trainee} | Any 1H | Decisive | Hardening\nShield | {Druid's Braid} | Shield | Sturdy/Divines | Tri-Stat\nBack staff | {Powerful Assault} | Ice Staff | Infused | Crusher\n?? When do I use this? | When you can run dungeons but not trials yet. Crimson Oath's Rive and Powerful Assault replace the trial sets.",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "list",
+     "title": "Alternative sets",
+     "body": "Crafted | {Fortified Brass}, {Wretched Vitality}\nOverland | {Senchal Defender}\nPvP | {Powerful Assault}\nDungeons | {Turning Tide}, {Crimson Oath's Rive}\nTrials | {Saxhleel Champion}, {War Machine}, {Vestments of Olorime}, {Lucent Echoes}, {Pearlescent Ward}, {Xoryn's Masterpiece}\nMonster sets | {Tremorscale}, {Baron Zaudrus}, {Encratis's Behemoth}",
+     "color": "#7a4fb5",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Passives",
+   "only": "",
+   "cards": [
+    {
+     "type": "table",
+     "title": "Core class lines",
+     "body": "Line | High | Medium | Low / skip\n{Winter's Embrace} | Glacial Presence, Frozen Armor, Icy Aura, Piercing Cold | – | –",
+     "color": "#3b63c4",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Siphoning",
+     "body": "Line | High | Medium | Low / skip\n{Siphoning} | Catalyst, Magicka Flood, Transfer | Soul Siphoner | –",
+     "color": "#3b63c4",
+     "only": "gl,ds,rl,soa",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Grave Lord",
+     "body": "Line | High | Medium | Low / skip\n{Grave Lord} | – | – | Death Knell, Dismember, Rapid Rot (low). Reusable Parts: skip\n?? Why no high passives? | You take Grave Lord for the Glacial Colossus ultimate, not for its passives.",
+     "color": "#3b63c4",
+     "only": "gl,af",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Daedric Summoning",
+     "body": "Line | High | Medium | Low / skip\n{Daedric Summoning} | Rebate, Power Stone, Daedric Protection, Expert Summoner | – | –",
+     "color": "#3b63c4",
+     "only": "ds",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Restoring Light",
+     "body": "Line | High | Medium | Low / skip\n{Restoring Light} | Mending, Sacred Ground | Light Weaver, Master Ritualist | –",
+     "color": "#3b63c4",
+     "only": "rl",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Soldier of Apocrypha",
+     "body": "Line | High | Medium | Low / skip\n{Soldier of Apocrypha} | Aegis of the Unseen, Wellspring of the Abyss, Circumvented Fate, Implacable Outcome | – | –",
+     "color": "#3b63c4",
+     "only": "soa",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Ardent Flame",
+     "body": "Line | High | Medium | Low / skip\n{Ardent Flame} | Combustion, Traumatic Burns, Fan the Flames, A Soul Ablaze | – | –",
+     "color": "#3b63c4",
+     "only": "af",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Weapons & armor",
+     "body": "Line | High | Medium | Low / skip\n{One Hand and Shield} | Fortress, Sword and Board, Deflect Bolts | Deadly Bash, Battlefield Mobility | –\n{Destruction Staff} | Elemental Force, Ancient Knowledge | – | Penetrating Magic, Destruction Expert (low). Tri Focus: do NOT unlock\n{Light Armor} | Evocation | Spell Warding, Prodigy | Grace, Concentration\n{Medium Armor} | Wind Walker, Athletics | Agility | Dexterity. Improved Sneak: skip\n{Heavy Armor} | Resolve, Juggernaut, Revitalize, Rapid Mending | Constitution | –",
+     "color": "#2a8c82",
+     "only": "",
+     "w": 640
+    },
+    {
+     "type": "table",
+     "title": "Guilds, world & craft",
+     "body": "Line | High | Medium | Low / skip\n{Mages Guild} | Mage Adept, Everlasting Magic | Magicka Controller | Might of the Guild (low). Persuasive Will: skip\n{Undaunted} | Undaunted Command, Undaunted Mettle | – | –\n{Psijic Order} | – | Concentrated Barrier | Clairvoyance, Spell Orb, Deliberation: skip\nAlliance War – Support | – | Magicka Aid | Combat Medic, Battle Resurrection: skip\nRacial | all of them | – | –\n{Alchemy} | Medicinal Use | – | everything else: skip",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 640
+    }
+   ]
+  },
+  {
+   "name": "Stats, CP & consumables",
+   "only": "",
+   "cards": [
+    {
+     "type": "list",
+     "title": "Race – Nord",
+     "body": "{Rugged} | +2600 armor\n{Stalwart} | +1500 max Stamina, +0.5 ultimate per second\n{Resist Frost} | +1000 max Health, +4620 Frost Resistance",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Mundus",
+     "body": "{The Atronach} | default: +310 Magicka recovery (507 with 7 Divines)\n{The Lady} | if under the 33,000 armor cap: +2744 armor (4489 with 7 Divines)",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Attributes",
+     "body": "Default | 64 into Health\nWith Magicka passives or sets | ~45 Health, 19 Stamina, 0 Magicka – keep max Stamina above max Magicka\n?? Why keep Stamina above Magicka? | Scribed skills like Shield Throw cost your highest max resource, so you want Stamina to be that resource.",
+     "color": "#c99a2e",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Champion Points – slotted",
+     "body": "Warfare (blue) | {Ironclad}, {Duelist's Rebuff}, {Bulwark} (shield or frost staff), {Focused Mending}\nFitness (red) | {Boundless Vitality}, {Fortified}, {Rejuvenation}, {Celerity}\nCraft (green) | {Steed's Blessing}",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Champion Points – swaps & options",
+     "body": "{Shield Master} | replaces Fortified at the armor cap\n{Enduring Resolve} | replaces Bulwark for Nords\n{Bracing Anchor} | for blockable damage – never together with Immovable\nOther options | {Sustained by Suffering}, {Bastion}, {Ward Master}, {On Guard}, {Arcane Alacrity}, {Expert Evasion}, {Unassailable}",
+     "color": "#5f8a2f",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Food",
+     "body": "{Jewels of Misrule} | default: +3927 Health, +357 Stam & Mag recovery\n{Orzorga's Smoked Bear Haunch} | best for tanking, expensive: +4312 Health, +406 Health rec, +369 Stam & Mag rec\n{Orzorga's Red Frothgar} | permablocking: +5395 Health, +493 Magicka rec\n{Bewitched Sugar Skulls} | specific fights: +4620 Health, +4250 Stam & Mag, +462 Health rec\n{Candied Jester's Coins} | no Health, e.g. Cloudrest execute: +4592 Stamina, +459 Magicka rec\n?? Jewels of Misrule or Bear Haunch? | Bear Haunch is a bit better in every stat but expensive. Jewels of Misrule is the cheap default.",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Potions",
+     "body": "Tri-Stat | default. Columbine + Bugloss + Mountain Flower\nHeroism | situational, ult gen + Minor Heroism, expensive. Dragon Rheum + Dragon's Blood + Columbine",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    }
+   ]
+  },
+  {
+   "name": "Where to use & patch notes",
+   "only": "",
+   "cards": [
+    {
+     "type": "list",
+     "title": "Best content for Grave Lord",
+     "body": "Exiled Redoubt HM | \nLucent Citadel | \nNaj-Caldeesh | \n?? Why these? | The guide links an ESO Logs run with this line for each of these.",
+     "color": "#2a8c82",
+     "only": "gl",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Best content for Daedric Summoning",
+     "body": "Lep Seclusa HM | \nSanity's Edge | \n?? Why these? | The guide links an ESO Logs run with this line for each of these.",
+     "color": "#2a8c82",
+     "only": "ds",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Best content for Restoring Light",
+     "body": "Red Petal Bastion HM | \nLucent Citadel | \nNaj-Caldeesh | \n?? Why these? | The guide links an ESO Logs run with this line for each of these.",
+     "color": "#2a8c82",
+     "only": "rl",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Best content for Soldier of Apocrypha",
+     "body": "Bal Sunnar HM | \nLep Seclusa | \n?? Why these? | The guide links an ESO Logs run with this line for each of these.",
+     "color": "#2a8c82",
+     "only": "soa",
+     "w": 300
+    },
+    {
+     "type": "list",
+     "title": "Best content for Ardent Flame",
+     "body": "Black Gem Foundry HM | \nRockgrove | \n?? Why these? | The guide links an ESO Logs run with this line for each of these.",
+     "color": "#2a8c82",
+     "only": "af",
+     "w": 300
+    },
+    {
+     "type": "note",
+     "title": "Update 52 changes (PTS)",
+     "body": "Not live yet when this was written – check before relying on them.\n- {Immovable} also taunts up to 6 nearby enemies\n- Maturation Minor Toughness and Circumvented Fate Minor Evasion now last 1 minute (was 20 s)\n- {Glacial Colossus} costs 175 ult (was 150), 12% less damage, 75% more vs Major Vulnerability\n- {Power Bash} and {Shield Throw} scale off the higher of Physical or Spell Resistance\n- {Defensive Stance} shield scales off resistances instead of max Health\n- Decisive 55% → 68%, Charged 235% → 225%\n- Perfected {Void Bash}: 1190 armor instead of 965 max Health",
+     "color": "#c2413b",
+     "only": "",
+     "w": 300
+    },
+    {
+     "type": "link",
+     "title": "ESO Logs & full guide",
+     "body": "https://hyperioxes.com/eso/tank/subclass-build\nThe original guide links an ESO Logs report for each run.",
+     "color": "#6b7176",
+     "only": "",
+     "w": 300
+    }
+   ]
+  }
+ ]
+}
