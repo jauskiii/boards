@@ -43,6 +43,10 @@ The script asks a few questions, then:
 
 For HTTPS on your own domain: `sudo certbot --apache -d boards.example.com`
 
+Every step is printed as it runs, and at the end the script checks that the sign-in page really opens. If something fails, it names the step, shows the error and keeps a full log in `/var/log/boards-install.log`.
+
+**Site does not open?** Run `sudo bash install.sh doctor`. It checks PHP, the database connection, users, the Apache PHP module, the site config, and whether the sign-in page loads.
+
 ### Shared hosting / no shell
 
 Upload the files, create an empty MySQL database in the host's panel, then open `https://your-site/boards/install.php` and fill in the form.
