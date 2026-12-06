@@ -113,3 +113,4 @@ install.sh update.sh
 BOARDS_ADMIN_PASS=test1234 php bin/install.php --driver=sqlite --admin=admin
 php -S 127.0.0.1:8080
 ```
+"# boards" 
